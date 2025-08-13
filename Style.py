@@ -55,6 +55,7 @@ class MD5CrackerPro(QWidget):
                 "easing": QEasingCurve.OutExpo
             }
         }
+        self.resize(2000, 1200)
         self.current_files = {}
         self.style_manager = StyleManager(self.design_config)
         self.function = Function(self)
